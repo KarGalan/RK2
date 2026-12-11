@@ -3,11 +3,10 @@ import os
 from pathlib import Path
 
 import numpy as np
-from PIL import Image
 import torch
+from PIL import Image
 from torch import nn
 from torch.nn import functional as F
-
 
 DEFAULT_MODEL_PATH = Path(
     os.getenv("MODEL_PATH", "outputs/stage2_dcgan_generator.pt")

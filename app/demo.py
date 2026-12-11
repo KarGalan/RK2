@@ -3,7 +3,6 @@ import gradio as gr
 
 from app.model import ModelService
 
-
 model_service = ModelService()
 
 

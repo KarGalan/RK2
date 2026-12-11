@@ -6,7 +6,6 @@ from PIL import Image
 
 from app.api import app, model_service
 
-
 client = TestClient(app)
 
 

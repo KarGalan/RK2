@@ -8,7 +8,6 @@ from pydantic import BaseModel, Field
 
 from app.model import ModelService
 
-
 app = FastAPI(
     title="The Mirror That Lies API",
     version="1.0.0",
